@@ -1,8 +1,6 @@
 ### custom your own Hatch for your turret:
-1. Make building Def
-2. add comp+@ your turret 
-
-
+1. Make building Def.
+2. add comp+@ your turret.
 
 
 1. Make building(hatch) Def
@@ -10,8 +8,8 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-<ThingDef ParentName="BuildingBase" Name="GTM_Hatchbase"> <!-- plz change here! -->
-	<defName>GTM_Hatch</defName> <!-- plz change here! -->
+<ThingDef ParentName="BuildingBase" Name="mustchangehere"> <!-- must change here! -->
+	<defName>GTM_Hatch</defName> <!-- must change here! -->
     <label>Hatch</label>
     <description>Hide Turret. even smart enemy never know about this.</description>
     <thingClass>FP_GTM.GTM_Hatch</thingClass> <!-- do not change here. -->
@@ -63,8 +61,8 @@
     </graphicData>
   </ThingDef>
   
-  <ThingDef ParentName="GTM_Hatchbaseqwer"> <!-- plz change here! -->
-  <defName>GTM_Hatch_Bigqwer</defName> <!-- plz change here! -->
+  <ThingDef ParentName="mustchangehere"> <!-- must change here! -->
+  <defName>GTM_Hatch_Bigqwer</defName> <!-- must change here! -->
   <size>(2,2)</size>
   <graphicData>
       <texPath>Things/Building/GTM_Hatch</texPath> <!-- plz change here! -->
@@ -76,8 +74,8 @@
     </graphicData>
   </ThingDef>
   
-  <ThingDef ParentName="GTM_Hatchbaseqwer"> <!-- plz change here! -->
-  <defName>GTM_Hatch_XBigqwer</defName> <!-- plz change here! -->
+  <ThingDef ParentName="mustchangehere"> <!-- must change here! -->
+  <defName>GTM_Hatch_XBigqwer</defName> <!-- must change here! -->
   <size>(3,3)</size>
   <graphicData>
       <texPath>Things/Building/GTM_Hatch</texPath> <!-- plz change here! -->
@@ -89,8 +87,8 @@
     </graphicData>
   </ThingDef>
   
-  <ThingDef ParentName="GTM_Hatchbaseqwer"> <!-- plz change here! -->
-  <defName>GTM_Hatch_XXBigqwer</defName> <!-- plz change here! -->
+  <ThingDef ParentName="mustchangehere"> <!-- must change here! -->
+  <defName>GTM_Hatch_XXBigqwer</defName> <!-- must change here! -->
   <size>(4,4)</size>
   <graphicData>
       <texPath>Things/Building/GTM_Hatch</texPath> <!-- plz change here! -->
@@ -107,6 +105,7 @@
 ```
 copy this. Change what you want. just don't change thingclass. and save your Def folder.
 
+if you don't need 2*2 or 3*3 or 4*4, delete it.
 
 2. add comp+@ in patch file
 ```
@@ -141,3 +140,5 @@ copy this. Change what you want. just don't change thingclass. and save your Def
 
 </Patch>
 ```
+
+3. make sure your texture and 
