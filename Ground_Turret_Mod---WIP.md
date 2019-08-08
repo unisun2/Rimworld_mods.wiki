@@ -1,6 +1,6 @@
 1. use normal hatch to your turret:
 
-`<?xml version="1.0" encoding="UTF-8"?>
+```<?xml version="1.0" encoding="UTF-8"?>
 <Patch>
   
   <!-- Using the magical wonders of JecsTools -->
@@ -28,7 +28,7 @@
 	</match>
   </Operation>
 
-</Patch>`
+</Patch>```
 input like this in your mods/Patches/GTM.xml file.
 
 
