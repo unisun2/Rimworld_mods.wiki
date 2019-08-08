@@ -4,7 +4,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Patch>
   
-  <!-- Using the magical wonders of JecsTools -->
   <Operation Class="PatchOperationFindMod">
 	<mods>
 		<li>Ground Turret Mod</li>
