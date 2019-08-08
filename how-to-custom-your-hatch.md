@@ -1,6 +1,6 @@
-### custom your own Hatch for your turret:
-1. Make building Def.
-2. add comp+@ your turret.
+## custom your own Hatch for your turret:
+### 1. Make building Def.
+### 2. add comp+@ your turret.
 
 
 1. Make building(hatch) Def
