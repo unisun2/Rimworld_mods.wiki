@@ -28,7 +28,8 @@
 	</match>
   </Operation>
 
-</Patch>```
+</Patch>
+```
 input like this in your mods/Patches/GTM.xml file.
 
 
