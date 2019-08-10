@@ -17,7 +17,7 @@ use just texture:
 				<xpath>Defs/ThingDef[defName="yourturret1"]/comps</xpath>
 			<value>
 				<li Class="FP_GTM.CompProperties_FP_GTM_B">
-				<CustomxPath>UI/Commands/GTMunburrow</CustomxPath>    <!-- important! -->
+				<CustomxPath>UI/Commands/GTMunburrow change here!</CustomxPath>    <!-- important! -->
 				</li>
 			</value>
 			</li>
@@ -25,7 +25,7 @@ use just texture:
 				<xpath>Defs/ThingDef[defName="yourturret2"]/comps</xpath>
 			<value>
 				<li Class="FP_GTM.CompProperties_FP_GTM_B">
-				<CustomxPath>UI/Commands/GTMunburrow</CustomxPath>    <!-- important! -->
+				<CustomxPath>UI/Commands/GTMunburrow change here!</CustomxPath>    <!-- important! -->
 				</li>
 			</value>
 			</li>
@@ -36,7 +36,7 @@ use just texture:
 
 </Patch>
 ```
-input this in your mod/Patches.
+input this in your mod/Patches. Finish!
 
 
 
