@@ -1,4 +1,46 @@
 ## custom your own Hatch for your turret:
+
+use just texture:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+  
+  <Operation Class="PatchOperationFindMod">
+	<mods>
+		<li>Ground Turret Mod</li>
+	</mods>
+	<match Class="PatchOperationSequence">
+		<success>Always</success>
+		<operations>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="yourturret1"]/comps</xpath>
+			<value>
+				<li Class="FP_GTM.CompProperties_FP_GTM_B">
+				<CustomxPath>UI/Commands/GTMunburrow</CustomxPath>    <!-- important! -->
+				</li>
+			</value>
+			</li>
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="PulsefireTurretGun"]/comps</xpath>
+			<value>
+				<li Class="FP_GTM.CompProperties_FP_GTM_B">
+				<CustomxPath>UI/Commands/GTMunburrow</CustomxPath>    <!-- important! -->
+				</li>
+			</value>
+			</li>
+			
+		</operations>
+	</match>
+  </Operation>
+
+</Patch>
+```
+input this in your mod/Patches.
+
+
+
+
 ### 1. Make building Def.
 ### 2. add comp+@ your turret.
 
@@ -140,5 +182,3 @@ if you don't need 2*2 or 3*3 or 4*4, delete it.
 
 </Patch>
 ```
-
-3. make sure your texture and 
