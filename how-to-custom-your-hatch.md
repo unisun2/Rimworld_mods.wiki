@@ -22,7 +22,7 @@ use just texture:
 			</value>
 			</li>
 			<li Class="PatchOperationAdd">
-				<xpath>Defs/ThingDef[defName="PulsefireTurretGun"]/comps</xpath>
+				<xpath>Defs/ThingDef[defName="yourturret2"]/comps</xpath>
 			<value>
 				<li Class="FP_GTM.CompProperties_FP_GTM_B">
 				<CustomxPath>UI/Commands/GTMunburrow</CustomxPath>    <!-- important! -->
