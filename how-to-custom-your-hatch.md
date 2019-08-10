@@ -1,6 +1,6 @@
 ## custom your own Hatch for your turret:
 
-use just texture:
+## use just texture:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -40,7 +40,7 @@ input this in your mod/Patches. Finish!
 
 
 
-
+## custom all of hatch:
 ### 1. Make building Def.
 ### 2. add comp+@ your turret.
 
