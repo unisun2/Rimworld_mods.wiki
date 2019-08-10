@@ -1,6 +1,6 @@
 ## custom your own Hatch for your turret:
 
-## use just texture:
+## change just texture:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
